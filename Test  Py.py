@@ -1,3 +1,3 @@
 import secrets
-h = secrets.token_hex(5000)
+h = secrets.token_hex(50000000)
 print(h)
