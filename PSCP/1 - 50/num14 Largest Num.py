@@ -27,3 +27,12 @@ def main():
     else:
         print(y)
 main()
+
+def num(a,b,c):
+    print(a)
+
+
+a = input()
+b = input()
+c = input()
+print(num(a,b,c))
